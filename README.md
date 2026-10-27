@@ -40,6 +40,11 @@ All work lives in this single notebook.
 
 Expected runtime: about 5–10 minutes on CPU (most of it is the 18-configuration grid search).
 
+After grid search, the notebook saves the tuned model, its config and the target scaling to
+`artifacts/` (not committed). The smoke test at the end (Section 12) loads those files and
+predicts a few test windows, so after a restart you only need to run the imports cell and
+the smoke test cell, with no retraining.
+
 ## Reproducibility
 
 - Random seed: 42 (NumPy and PyTorch)
