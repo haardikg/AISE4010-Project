@@ -1,0 +1,18 @@
+{
+  "model_name": "GRU (Tuned)",
+  "class": "RecurrentNet",
+  "kwargs": {
+    "cell": "GRU",
+    "n_features": 21,
+    "hidden_size": 128,
+    "num_layers": 1
+  },
+  "train_settings": {
+    "lr": 0.001,
+    "epochs": 50,
+    "patience": 8
+  },
+  "val_mae": 91.75,
+  "selection_rule": "lowest validation MAE over all trained networks",
+  "weights_sha256": "d3f523a6e89c0d010b99fc18dcbf040921015efa7c95a6b3d51dc911cc387f4c"
+}
